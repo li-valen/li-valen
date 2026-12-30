@@ -19,7 +19,7 @@
 </div>
 
 <h2>About Me:</h2>
-<p>I am a high school student in Philly</p>
+<p>I am an undergrad at Harvard</p>
 <p> - ⚙️ I complete projects from time to time as a self-taught programmer.</p>
 <p> - ♟️ My hobbies are Poker, Chess, Cubing, Pen spinning, and Computer/Keyboard Building. </p>
 <p> - 🏆 Peak Immortal in Valorant, Sub 10 in Ranked Minecraft Speedrunning, Sub 20 3x3 Cubing </p>
