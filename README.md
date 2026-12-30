@@ -29,9 +29,9 @@
 ---
 
 ### 🚀 Personal Projects & Websites:
-- [LearnAI](https://li-valen.github.io/LearnAI)
-- [Valen Mail](https://github.com/li-valen/valen-mail)
 - [Wisp](https://github.com/li-valen/wisp)
+- [Valen Mail](https://github.com/li-valen/valen-mail)
+- [LearnAI](https://li-valen.github.io/LearnAI)
 - [FRC Robotics (Team 10918)](https://github.com/li-valen/10918-FRC)
 - [SMBJ Classifier](https://github.com/li-valen/SMBJClassifier)
 
