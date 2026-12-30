@@ -30,7 +30,6 @@
 
 ### 🚀 Personal Projects & Websites:
 - [LearnAI](https://li-valen.github.io/LearnAI)
-- [Micro Pantry (iOS App)](https://apps.apple.com/us/app/micro-pantry/id6752362422)
 - [Valen Mail](https://github.com/li-valen/valen-mail)
 - [Wisp](https://github.com/li-valen/wisp)
 - [FRC Robotics (Team 10918)](https://github.com/li-valen/10918-FRC)
