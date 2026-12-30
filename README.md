@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/valen-li/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  <a href="mailto:valenli@wharton.upenn.edu">
+  <a href="mailto:valenli@college.harvard.edu">
     <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
   </a>
   <a href="https://github.com/li-valen">
@@ -23,8 +23,8 @@
 <p> - ⚙️ I complete projects from time to time as a self-taught programmer.</p>
 <p> - ♟️ My hobbies are Poker, Chess, Cubing, Pen spinning, and Computer/Keyboard Building. </p>
 <p> - 🏆 Peak Immortal in Valorant, Sub 10 in Ranked Minecraft Speedrunning, Sub 20 3x3 Cubing </p>
-<p> - 💻 Web/Mobile App Full-Stack Dev, Robotics, Data Science, Machine Learning</p>
-<p> - 📭 Feel free to reach out to me via LinkedIn or email. </p>
+<p> - 💻 Machine Learning, Robotics, Data Science</p>
+<p> - 📭 Feel free to reach out to me via email. </p>
 
 ---
 
